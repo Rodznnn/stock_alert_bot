@@ -1,0 +1,9 @@
+{
+  "index_thresholds": {
+    "IS3R.DE": 5.0,
+    "IUSQ.DE": 5.0,
+    "BTC-USD": 0.0,
+    "ETH-USD": 0.0,
+    "XRP-USD": 0.0
+  }
+}
